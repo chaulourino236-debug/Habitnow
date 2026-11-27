@@ -1,0 +1,1 @@
+HabitFlow: envie TODOS estes ficheiros (todos soltos, na raiz) para um alojamento HTTPS gratuito e instale pelo Chrome (menu > Instalar aplicação).
